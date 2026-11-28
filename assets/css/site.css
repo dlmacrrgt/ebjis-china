@@ -629,36 +629,28 @@ ol {
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
-  gap: 2px;
+  justify-content: center;
+  min-width: 52px;
+  height: 34px;
   margin-left: auto;
-  padding: 3px;
+  padding: 0 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--white);
-}
-
-.lang-switch button {
-  min-width: 30px;
-  padding: 5px 7px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted);
+  color: var(--teal-800);
   font-family: var(--font-sans);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-.lang-switch button[aria-pressed="true"] {
-  background: var(--teal-700);
-  color: #fff;
-}
-
-.lang-switch button:hover {
-  color: var(--teal-800);
+.lang-switch:hover {
+  border-color: var(--teal-200);
+  background: var(--teal-50);
+  color: var(--teal-900);
 }
 
 .nav-toggle {
@@ -2769,12 +2761,6 @@ body.modal-open {
   border-radius: 50%;
   object-fit: cover;
   object-position: center 18%;
-  filter: grayscale(1);
-  transition: filter 0.35s ease;
-}
-
-.faculty-card:hover .faculty-photo {
-  filter: grayscale(0.15);
 }
 
 .faculty-card::after {

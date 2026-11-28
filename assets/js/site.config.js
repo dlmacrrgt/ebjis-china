@@ -8,6 +8,7 @@ window.SITE = {
   email: "ebjis_china@163.com",
   contact: {
     name: "刘涵（Liu Han）",
+    nameEn: "Liu Han",
     phone: "136 8569 1914",
     phoneHref: "+8613685691914",
   },
@@ -19,8 +20,10 @@ window.SITE = {
     start: "2027-01-09T08:30:00+08:00",
     end: "2027-01-10T18:10:00+08:00",
     dateText: "2027 年 1 月 9—10 日",
+    dateTextEn: "9–10 January 2027",
     dateShort: "2027.01.09—10",
     city: "中国 · 成都",
+    cityEn: "Chengdu, China",
     venue: "四川大学华西医院 厚德楼一楼 第五会议室",
     venueEn:
       "The Fifth Conference Meeting Room, First Floor, Houde Building, West China Hospital of Sichuan University",
@@ -28,6 +31,7 @@ window.SITE = {
     addressEn:
       "No. 37 Wai Nan Guoxue Lane, Wuhou District, Chengdu, Sichuan 610041, China",
     participants: "50—80 人",
+    participantsEn: "50–80",
     certificate: "EBJIS 培训证书",
   },
   links: {
