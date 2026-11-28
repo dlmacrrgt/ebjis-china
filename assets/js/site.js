@@ -440,7 +440,7 @@
           "",
           message,
           "",
-          "（本邮件由 EBJIS 中国分会网站生成）",
+          "（本邮件由 EBJIS 中国课程网站生成）",
         ].join("\n");
         var href = mailto(subject, body);
 
@@ -556,13 +556,13 @@
           "单位：",
           "邮箱：",
           "",
-          "（本邮件由 EBJIS 中国分会网站生成）",
+          "（本邮件由 EBJIS 中国课程网站生成）",
         ].join("\n")
       );
       action.innerHTML = "订阅上线通知 " + ICON.arrow;
       note.textContent = "资料正在整理中，上线后将通过邮件通知。";
       $(".modal-source", dialog).textContent =
-        "本页资料由 EBJIS 中国分会（筹备）学术组整理，正式发布前请勿引用或转载。";
+        "本页资料由 EBJIS 中国学术组整理，正式发布前请勿引用或转载。";
     }
 
     document.body.classList.add("modal-open");
@@ -772,6 +772,211 @@
 
   /* ---------- boot ---------- */
 
+  /* ---------- Chinese / English interface labels ---------- */
+
+  function initLanguageSwitch() {
+    var switcher = $("[data-lang-switch]");
+    if (!switcher) return;
+    var buttons = $$("[data-lang]", switcher);
+    if (!buttons.length) return;
+
+    var selector = [
+      ".brand-sub",
+      ".footer-brand__name span",
+      ".org-card span",
+      ".path-card__num",
+      ".eyebrow",
+      ".hero-subtitle",
+      ".course-official",
+      ".agenda-sub",
+      ".agenda-section > span",
+      ".agenda-section strong",
+      ".agenda-section em",
+      ".agenda-head span",
+      ".faculty-role",
+      ".pass-en",
+      ".pass-grid span",
+      ".pass-admit",
+      ".module-num",
+      ".map-card__label",
+      ".map-card p",
+      ".hero-date__label",
+      ".hero-date__month",
+      ".hero-meta-item span",
+      ".info-strip__item span",
+      ".resource-hero-meta > div > span",
+      ".footer-title",
+      ".partner-item span",
+      ".event-section__head span",
+      ".event-feature__date span",
+    ].join(",");
+
+    var items = $$(selector).map(function (el) {
+      return {
+        el: el,
+        html: el.innerHTML,
+        hidden: el.hidden,
+        display: el.style.display,
+      };
+    });
+
+    var zh = {
+      "What You Will Learn": "课程内容",
+      "Clinical Principle": "临床原则",
+      "Learning Resources": "学习资源",
+      "Academic Calendar": "学术日历",
+      "About EBJIS in China": "关于 EBJIS 在中国",
+      "Take Part": "参与",
+      "Chengdu 2027": "成都 2027",
+      "Organized by EBJIS": "组织机构",
+      "Write to Us": "联系我们",
+      "About EBJIS": "关于 EBJIS",
+      "Learning Objectives": "学习目标",
+      "Fees & Details": "费用与详情",
+      "Our Approach": "我们的做法",
+      "FAQ · 联系相关": "常见问题",
+      "Save the date": "会议日期",
+      "JANUARY 2027": "2027 年 1 月",
+      "DATE": "日期",
+      "CITY": "城市",
+      "EBJIS · CERTIFICATE": "EBJIS · 培训证书",
+      Date: "日期",
+      Venue: "地点",
+      Language: "语言",
+      Participants: "名额",
+      Format: "形式",
+      Highlight: "亮点",
+      Resources: "资源",
+      Topics: "主题",
+      Update: "更新",
+      Explore: "导航",
+      About: "关于",
+      Contact: "联系",
+      "Organized by": "主办",
+      Past: "往期",
+      "Upcoming · EBJIS Course": "即将举行 · EBJIS 课程",
+      "VENUE · WEST CHINA HOSPITAL": "会场 · 华西医院",
+      "Day 1 · Fundamentals of PJI and Bone Infection": "第一天 · PJI 与骨感染基础",
+      "Day 2 · Clinical Knowledge of PJI and Bone Infection": "第二天 · PJI 与骨感染的临床知识",
+      "International Faculty · EBJIS President 2025—2027": "国际讲师 · EBJIS 主席（2025—2027）",
+      "International Faculty · EBJIS President 2021—2023": "国际讲师 · EBJIS 前主席（2021—2023）",
+      "International Faculty · Deputy Head, ZMSI": "国际讲师 · ZMSI 副主任",
+      "Honorary Chair · 名誉主席": "名誉主席",
+      "Local Chair · 本地主席": "本地主席",
+      "Committee": "委员会",
+      "Academic": "学术",
+      "Young Scholars": "青年学者",
+      "Secretariat": "秘书处",
+    };
+
+    var cjk = /[\u3400-\u9fff]/;
+
+    function translateEyebrow(text) {
+      if (zh[text]) return zh[text];
+      if (text.indexOf(" · ") !== -1) {
+        var parts = text.split(" · ");
+        var before = parts[0];
+        var after = parts.slice(1).join(" · ");
+        if (!cjk.test(before) && cjk.test(after)) return after.trim();
+      }
+      return text;
+    }
+
+    function restore() {
+      items.forEach(function (item) {
+        item.el.innerHTML = item.html;
+        item.el.hidden = item.hidden;
+        item.el.style.display = item.display;
+      });
+    }
+
+    function applyChinese() {
+      restore();
+      items.forEach(function (item) {
+        var el = item.el;
+        var text = el.textContent.trim();
+        if (!text) return;
+
+        if (el.matches(".pass-en") || el.matches(".agenda-sub") && text.indexOf(" · ") === -1) {
+          el.hidden = true;
+          return;
+        }
+
+        if (el.matches(".brand-sub, .footer-brand__name span")) {
+          el.textContent = "骨与关节感染 · 中国";
+        } else if (el.matches(".org-card span")) {
+          el.textContent = zh[text] || text;
+        } else if (el.matches(".path-card__num")) {
+          el.textContent = text.replace(/^PATH/, "路径");
+        } else if (el.matches(".eyebrow")) {
+          el.textContent = translateEyebrow(text);
+        } else if (el.matches(".hero-subtitle")) {
+          el.textContent = text.split(" · ")[0].trim();
+        } else if (el.matches(".course-official")) {
+          el.textContent = "EBJIS 中国基础培训课程 · 骨与关节感染基础与临床知识";
+        } else if (el.matches(".agenda-sub")) {
+          var parts = text.split(" · ");
+          var last = parts[parts.length - 1].trim();
+          last = last.replace(/^Moderator:\s*/, "主持：");
+          if (last === "All faculty and audiences") last = "全体讲者与学员";
+          el.textContent = last;
+        } else if (el.matches(".agenda-section > span")) {
+          el.textContent = text.replace(/^Section/i, "板块");
+        } else if (el.matches(".agenda-section strong")) {
+          el.textContent = text.split(" · ")[0].trim();
+        } else if (el.matches(".agenda-section em")) {
+          el.textContent = text.replace(/^Chair:\s*/, "主持：");
+        } else if (el.matches(".faculty-role")) {
+          el.textContent = zh[text] || text;
+        } else if (el.matches(".module-num")) {
+          el.textContent = text.replace(/^THEME/, "主题");
+        } else if (el.matches(".map-card p")) {
+          el.innerHTML = item.html.replace(/First Floor/g, "一楼");
+        } else if (el.matches(".pass-admit")) {
+          el.textContent = zh[text] || text;
+        } else if (el.matches(".map-card__label")) {
+          el.textContent = zh[text] || text;
+        } else if (el.matches(".faculty-role")) {
+          el.textContent = zh[text] || text;
+        } else {
+          el.textContent = zh[text] || text;
+        }
+      });
+    }
+
+    function setMode(mode, persist) {
+      if (mode !== "en") mode = "zh";
+      restore();
+      if (mode === "zh") applyChinese();
+      buttons.forEach(function (button) {
+        button.setAttribute("aria-pressed", String(button.getAttribute("data-lang") === mode));
+      });
+      document.documentElement.setAttribute("data-ui-lang", mode);
+      if (persist) {
+        try {
+          window.localStorage.setItem("ebjis-ui-lang", mode);
+        } catch (error) {
+          /* 本地 file:// 预览或隐私模式下可能禁止 localStorage */
+        }
+      }
+    }
+
+    var saved = "zh";
+    try {
+      saved = window.localStorage.getItem("ebjis-ui-lang") || "zh";
+    } catch (error) {
+      saved = "zh";
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        setMode(button.getAttribute("data-lang"), true);
+      });
+    });
+
+    setMode(saved, false);
+  }
+
   function markCurrentNav() {
     var current = window.location.pathname.split("/").pop() || "index.html";
     $$(".nav-link").forEach(function (link) {
@@ -796,6 +1001,7 @@
     });
     initResourcePreview();
     initResourceLibrary();
+    initLanguageSwitch();
   }
 
   if (document.readyState === "loading") {

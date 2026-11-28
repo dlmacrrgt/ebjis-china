@@ -625,6 +625,42 @@ ol {
   flex: 0 0 auto;
 }
 
+.lang-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+}
+
+.lang-switch button {
+  min-width: 30px;
+  padding: 5px 7px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch button[aria-pressed="true"] {
+  background: var(--teal-700);
+  color: #fff;
+}
+
+.lang-switch button:hover {
+  color: var(--teal-800);
+}
+
 .nav-toggle {
   display: none;
   position: relative;
@@ -4650,7 +4686,7 @@ body.modal-open {
   }
 
   .utility-inner::before {
-    content: "EBJIS 中国分会";
+    content: "EBJIS CHINA";
     color: rgba(255, 255, 255, 0.54);
     font-size: 9px;
     font-weight: 600;

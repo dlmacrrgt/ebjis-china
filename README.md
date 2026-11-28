@@ -4,6 +4,8 @@
 
 这是一个纯静态网站，无账号、无支付、无后端依赖，可直接部署到 GitHub Pages。
 
+页面右上角有 **中 / EN** 界面切换：中文模式会把课程页、日程、讲者角色等处的英文说明转成中文，人名、缩写和官方英文标题保留；EN 模式恢复英文标注。正文主体仍为中文。
+
 ![首页预览](preview/home-hero.png)
 
 ## 页面
@@ -14,7 +16,7 @@
 | 成都课程 | `course.html` |
 | 学习资源 | `resources.html` |
 | 学术活动 | `events.html` |
-| 关于分会 | `about.html` |
+| 关于我们 | `about.html` |
 | 联系我们 | `contact.html` |
 
 ## 本地预览
@@ -27,15 +29,14 @@ python -m http.server 4173
 
 ## 部署到 GitHub Pages
 
-1. 新建一个 **Public** 仓库，例如 `ebjis-china`（免费 GitHub Pages 需要公开仓库）。
-2. 推送本目录到 `main` 分支。
-3. 仓库 **Settings → Pages → Build and deployment**
+仓库：<https://github.com/dlmacrrgt/ebjis-china>
+
+1. 仓库 **Settings → Pages → Build and deployment**
    - Source: **Deploy from a branch**
    - Branch: **main** / **/(root)**
    - Save
-4. 等待 1—2 分钟，访问：
-   - 仓库名为 `ebjis-china`：`https://<你的用户名>.github.io/ebjis-china/`
-   - 仓库名为 `<你的用户名>.github.io`：`https://<你的用户名>.github.io/`
+2. 等待 1—2 分钟，访问：
+   - `https://dlmacrrgt.github.io/ebjis-china/`
 
 仓库内已包含 `.nojekyll`，无需构建步骤。
 
@@ -45,7 +46,7 @@ python -m http.server 4173
 git init -b main
 git add .
 git commit -m "EBJIS China 2027 Chengdu course website"
-git remote add origin https://github.com/<你的用户名>/ebjis-china.git
+git remote add origin https://github.com/dlmacrrgt/ebjis-china.git
 git push -u origin main
 ```
 
@@ -70,7 +71,7 @@ git push -u origin main
 ├── 404.html
 ├── assets/
 │   ├── css/site.css
-│   ├── img/                # EBJIS 标识、站点徽标
+│   ├── img/                # EBJIS 标识、讲者照片、站点徽标
 │   ├── fonts/              # Manrope + Noto Serif SC 子集
 │   ├── js/
 │   └── files/              # 后续授权的课程资料
@@ -80,7 +81,7 @@ git push -u origin main
 
 ## 致谢
 
-- 课程信息来自 EBJIS 中国基础培训课程 V8 宣传册；公开版不展示讲者照片与医院标识
+- 课程信息来自 EBJIS 中国基础培训课程 V8 宣传册；讲者照片经授权使用；医院标识不在公开版展示
 - 结构参考 [EBJIS 官网](https://ebjis.org/)
 - 字体：Manrope、Noto Serif SC（SIL OFL 1.1）
 
