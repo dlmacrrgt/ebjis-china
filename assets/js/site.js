@@ -47,7 +47,7 @@
   function preRegistrationBody() {
     var course = SITE.course || {};
     return [
-      "您好，我希望报名参加「" + (course.title || "EBJIS 中国基础培训课程") + "」。",
+      "您好，我希望预登记参加「" + (course.title || "EBJIS 中国基础培训课程") + "」。",
       "",
       "课程时间：" + (course.dateText || "2027 年 1 月 9—10 日"),
       "课程地点：" + (course.venue || "四川大学华西医院 厚德楼一楼 第五会议室"),
@@ -59,9 +59,10 @@
       "手机 / 微信：",
       "邮箱：",
       "是否提交中英文双语病历参加病例讨论：是 / 否",
-      "是否申请双语病历优惠（500 元）：是 / 否",
       "是否需要邀请函：是 / 否",
       "其他问题：",
+      "",
+      "备注：正式报名、注册费、缴费、发票与学分安排以学会中文会议通知为准。",
       "",
       "（本邮件由 EBJIS 中国基础培训课程网站生成）",
     ].join("\n");
@@ -69,7 +70,7 @@
 
   function preRegistrationHref() {
     var course = SITE.course || {};
-    var subject = "EBJIS 中国基础培训课程报名｜姓名｜单位";
+    var subject = "EBJIS 中国基础培训课程预登记｜姓名｜单位";
     return mailto(subject, preRegistrationBody());
   }
 

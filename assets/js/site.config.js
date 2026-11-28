@@ -1,7 +1,7 @@
 /**
  * 站点全局配置
  * ------------------------------------------------------------
- * 数据来源：EBJIS 中国基础培训课程 V8 宣传册（2026-11）
+ * 数据来源：EBJIS 中国基础培训课程 V8 宣传册与 2027 年 1 月课程草案（2026-11）
  * 上线前请与 EBJIS / 会务组确认最终版本。
  */
 window.SITE = {
@@ -27,8 +27,6 @@ window.SITE = {
     address: "四川省成都市武侯区国学巷 37 号",
     addressEn:
       "No. 37 Wai Nan Guoxue Lane, Wuhou District, Chengdu, Sichuan 610041, China",
-    fee: "1,000 元",
-    discountFee: "500 元",
     participants: "50—80 人",
     certificate: "EBJIS 培训证书",
   },

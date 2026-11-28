@@ -158,7 +158,7 @@ window.RESOURCES = [
     title: "EBJIS 中国基础培训课程推荐阅读清单",
     en: "EBJIS China Basic Course recommended reading",
     desc: "按板块整理的课前阅读与延伸文献，含 EBJIS 定义、FRI 共识与代表性综述。",
-    detail: "课程报名开放后提供 PDF 版本，并随讲义更新。所有文献均链接原始出版方页面。",
+    detail: "正式课程资料发布后提供 PDF 版本，并随讲义更新。所有文献均链接原始出版方页面。",
     meta: "2027 成都课程 · 课前开放",
     tags: ["阅读", "课程", "成都 2027"],
     status: "soon",

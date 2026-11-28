@@ -40,6 +40,8 @@ python -m http.server 4173
 
 仓库内已包含 `.nojekyll`，无需构建步骤。
 
+报名与缴费：当前为邮件预登记；正式注册费、缴费、发票、退款与学分安排以学会中文版会议通知为准。
+
 ### 常用命令
 
 ```bash
@@ -54,7 +56,7 @@ git push -u origin main
 
 - `assets/js/site.config.js`：课程时间、邮箱、电话、外部链接
 - `assets/js/resources.data.js`：资源库条目
-- `course.html`：课程介绍、日程、讲者、报名与费用
+- `course.html`：课程介绍、日程、讲者、预登记与费用
 - `assets/css/site.css`：颜色、字体、版式
 - `assets/files/`：后续授权的课程资料
 
@@ -81,7 +83,7 @@ git push -u origin main
 
 ## 致谢
 
-- 课程信息来自 EBJIS 中国基础培训课程 V8 宣传册；讲者照片经授权使用；医院标识不在公开版展示
+- 课程信息来自 EBJIS 中国基础培训课程 V8 宣传册与 2027 年 1 月课程草案；讲者照片经授权使用；医院标识不在公开版展示
 - 结构参考 [EBJIS 官网](https://ebjis.org/)
 - 字体：Manrope、Noto Serif SC（SIL OFL 1.1）
 
