@@ -11,6 +11,7 @@ window.SITE = {
     nameEn: "Liu Han",
     phone: "136 8569 1914",
     phoneHref: "+8613685691914",
+    wechat: "dlmacrrgt2001",
   },
   course: {
     title: "EBJIS 中国基础培训课程",
@@ -18,7 +19,7 @@ window.SITE = {
       "Basic Course of EBJIS in China — Fundamentals and Clinical Knowledge of Bone & Joint Infection",
     shortTitleEn: "Basic Course of EBJIS in China",
     start: "2027-01-09T08:30:00+08:00",
-    end: "2027-01-10T18:10:00+08:00",
+    end: "2027-01-10T16:30:00+08:00",
     dateText: "2027 年 1 月 9—10 日",
     dateTextEn: "9–10 January 2027",
     dateShort: "2027.01.09—10",
@@ -31,6 +32,8 @@ window.SITE = {
     addressEn:
       "No. 37 Wai Nan Guoxue Lane, Wuhou District, Chengdu, Sichuan 610041, China",
     participants: "50—80 人",
+    fee: "1,000 元",
+    discountFee: "500 元",
     participantsEn: "50–80",
     certificate: "EBJIS 培训证书",
   },
