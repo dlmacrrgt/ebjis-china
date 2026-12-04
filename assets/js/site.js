@@ -916,6 +916,7 @@
       "Local Chair · 地区主席": "地区主席",
       "Special Faculty · 特邀专家": "特邀专家",
       "Faculty · 讲者": "讲者",
+      "EBJIS Board Member · EBJIS 执委": "EBJIS 执委",
       "Committee": "委员会",
       "Academic": "学术",
       "Young Scholars": "青年学者",

@@ -11,6 +11,20 @@ window.RESOURCE_TYPES = ["全部", "指南与共识", "课程讲义", "病例讨
 
 window.RESOURCES = [
   {
+    id: "ebjis-china-2027-official-notice",
+    type: "课程讲义",
+    title: "2026发-133号 欧洲骨与关节感染学会（EBJIS）中国基础课程的通知",
+    en: "Official Chinese society notice",
+    desc: "国内学会正式会议通知，含课程时间、地点、注册与参会安排。",
+    detail: "PDF 下载，具体安排以通知原文为准。",
+    meta: "PDF · 2026",
+    tags: ["通知", "课程", "PDF"],
+    status: "available",
+    url: "assets/files/2026-133-EBJIS-China-Basic-Course-Notice.pdf",
+    source: "中国国内学会",
+    featured: false,
+  },
+  {
     id: "ebjis-pji-definition-2021",
     type: "指南与共识",
     title: "EBJIS 假体周围感染（PJI）定义",

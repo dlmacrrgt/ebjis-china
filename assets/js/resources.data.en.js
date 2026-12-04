@@ -14,6 +14,20 @@ window.RESOURCE_TYPES = ["All", "Guidelines & Consensus", "Course Materials", "C
 
 window.RESOURCES = [
   {
+    id: "ebjis-china-2027-official-notice",
+    type: "Course Materials",
+    title: "Official Chinese Society Notice — EBJIS China Basic Course 2027",
+    en: "2026 No. 133 notice from the Chinese society",
+    desc: "Official meeting notice from the Chinese society, including course dates, venue, registration and participation arrangements.",
+    detail: "PDF download; the original notice prevails.",
+    meta: "PDF · 2026",
+    tags: ["Notice", "Course", "PDF"],
+    status: "available",
+    url: "../assets/files/2026-133-EBJIS-China-Basic-Course-Notice.pdf",
+    source: "Chinese society",
+    featured: false,
+  },
+  {
     id: "ebjis-pji-definition-2021",
     type: "Guidelines & Consensus",
     title: "The EBJIS definition of periprosthetic joint infection (PJI)",
