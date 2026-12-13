@@ -55,7 +55,7 @@
       return [
         "Hello, I would like to pre-register for the " + (course.titleEn || "EBJIS China Basic Course 2027") + ".",
         "",
-        "Course dates: " + (course.dateTextEn || "9–10 January 2027"),
+        "Course dates: " + (course.dateTextEn || "8–10 January 2027 (registration on 8 January)"),
         "Venue: " + (course.venueEn || "West China Hospital, Chengdu"),
         "",
         "Name:",
@@ -76,7 +76,7 @@
     return [
       "您好，我希望预登记参加「" + (course.title || "EBJIS 中国基础培训课程") + "」。",
       "",
-      "课程时间：" + (course.dateText || "2027 年 1 月 9—10 日"),
+      "课程时间：" + (course.dateText || "2027 年 1 月 8—10 日（1 月 8 日报到）"),
       "课程地点：" + (course.venue || "四川大学华西医院 厚德楼一楼 第五会议室"),
       "",
       "姓名：",
