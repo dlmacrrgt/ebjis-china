@@ -84,7 +84,7 @@ git push -u origin main
 
 ## 致谢
 
-- 课程信息来自 EBJIS 中国基础培训课程 V8 宣传册与 2027 年 1 月课程草案；讲者照片经授权使用；医院标识不在公开版展示
+- 课程信息来自中文版 V4 与英文版 V14 宣传页；讲者照片由本人提供；网页图片不含医院标识，PDF 宣传页以官方版本为准
 - 结构参考 [EBJIS 官网](https://ebjis.org/)
 - 字体：Manrope、Noto Serif SC（SIL OFL 1.1）
 

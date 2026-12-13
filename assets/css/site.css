@@ -5270,3 +5270,61 @@ body.modal-open {
     border-top: 0;
   }
 }
+
+
+.brochure-qr-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.brochure-qr-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+}
+
+.brochure-qr-card .qr-img {
+  display: block;
+  flex: 0 0 auto;
+  width: 150px;
+  height: 150px;
+  padding: 6px;
+  border-radius: 10px;
+  background: #fff;
+  object-fit: contain;
+}
+
+.brochure-qr-card h3 {
+  margin: 0 0 6px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.brochure-qr-card p {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.brochure-long {
+  margin-top: 20px;
+}
+
+@media (max-width: 720px) {
+  .brochure-qr-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brochure-qr-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
